@@ -5,6 +5,7 @@ Se siguió la estructura del repositorio [openGL3D](https://github.com/Htska/Gra
 
 El .txt necesario para cmake fue actualizado para emplear las herramientas requeridas en la práctica, como glfw y glew, las cuáles ya tengo instaladas en el sistema, por lo que no fue necesario instalar en tiempo de compilación. En dado caso de que en prácticas futuras esto sea necesario, se harán los respectivos cambios.
 
+Se cumplió un punto extra al tener al cubo girando sobre el eje Y
 ### Ejecución:
 En el directorio raíz del proyecto
 ```
